@@ -1,14 +1,43 @@
-# Python Functions — 50 runnable lessons
+# Python Functions — 50 individual lessons
 
-Clone: `git clone https://github.com/mabela7/functions.git`
+This repository contains **50 separate Python files**. Each file runs one lesson only. They progress from beginner to practical/advanced.
 
-Run from the repo folder: `python 01-beginner.py` (or `python3`).
+## Clone in Termux / Acode terminal
 
-Files:
-- `01-beginner.py`: lessons 01–10, function basics.
-- `02-intermediate.py`: lessons 11–20, defaults, scope, returns, validation.
-- `03-upper-intermediate.py`: lessons 21–30, args, kwargs, recursion, lambda, map/filter.
-- `04-advanced.py`: lessons 31–40, closures, decorators, generators, callbacks, hints, errors.
-- `05-practical-expert.py`: lessons 41–50, files, JSON, caching, calculator, contact book.
+```bash
+git clone https://github.com/mabela7/functions.git
+cd functions
+```
 
-Every file has line comments and challenges. Read, predict, run, change arguments, and experiment. No third-party packages are required.
+## Run one lesson at a time
+
+```bash
+python lessons/01_hello_function.py
+python lessons/02_call_twice.py
+```
+
+Replace `python` with `python3` if needed. You do not need to run all lessons together.
+
+## Levels
+
+- **01–10 Beginner:** defining/calling, parameters, arguments, return, input, conditions.
+- **11–20 Intermediate:** defaults, keyword arguments, multiple returns, scope, docstrings, validation.
+- **21–30 Upper intermediate:** `*args`, `**kwargs`, unpacking, recursion, lambda, nested functions, map/filter.
+- **31–40 Advanced:** closures, decorators, generators, callbacks, factories, type hints, exceptions.
+- **41–50 Practical / Expert:** files, JSON, validation, recursive search, composition, caching, calculator, contact book.
+
+Every lesson file includes explanations beside the code and a challenge. No third-party packages are required.
+
+## Symbols
+
+- `def` defines a function.
+- `()` holds parameters in a definition or arguments in a call.
+- `:` starts an indented block.
+- Indentation marks which statements belong to a function or control block.
+- `return` sends a value back to the caller.
+- `=` assigns a value; in a parameter list it can set a default.
+- `==` compares two values.
+- `*` multiplies, or collects/unpacks positional arguments depending on context.
+- `**` raises a number to a power, or collects/unpacks keyword arguments depending on context.
+- `->` marks a type-hinted return type.
+- `#` begins a comment.
